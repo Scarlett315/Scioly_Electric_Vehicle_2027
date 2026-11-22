@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "electric_vehicle_pcb") (type "KiCad") (uri "${KIPRJMOD}/electric_vehicle_pcb.pretty") (options "") (descr ""))
+	(lib (name "electric_vehicle_footprints") (type "KiCad") (uri "${KIPRJMOD}/electric_vehicle_footprints.pretty") (options "") (descr ""))
+)
