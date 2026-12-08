@@ -92,7 +92,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -6180,15 +6179,39 @@
 		)
 	)
 	(gr_rect
-		(start 142.5 53.65)
-		(end 244.9 120.15)
+		(start 146.25 53.65)
+		(end 244 120.15)
 		(stroke
 			(width 0.2)
-			(type default)
+			(type solid)
 		)
 		(fill no)
-		(layer "B.Cu")
+		(layer "Edge.Cuts")
 		(uuid "ab6fc9db-7f9f-4233-8f54-c0c69d2600e4")
+	)
+	(gr_text "Electric Vehicle"
+		(at 242.75 118.5 0)
+		(layer "F.SilkS")
+		(uuid "7562bc84-5103-4597-b69d-a237122da36f")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.1)
+			)
+			(justify right bottom)
+		)
+	)
+	(gr_text "Edgemont A"
+		(at 148 118.75 0)
+		(layer "F.SilkS")
+		(uuid "e35fcdd7-d7c6-4631-ba88-fe7a99f2769e")
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
 	)
 	(segment
 		(start 237.9 86.67)
