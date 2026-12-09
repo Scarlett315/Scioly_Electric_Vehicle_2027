@@ -6529,6 +6529,18 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "RANDY SCARLETT"
+		(at 81.7 54.2 0)
+		(layer "B.SilkS")
+		(uuid "285bb03d-6054-476b-b489-54cdb7575a6b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(segment
 		(start 90.05 69.55)
 		(end 92.24 67.36)
@@ -7655,15 +7667,7 @@
 		(width 1.2)
 		(layer "F.Cu")
 		(net "Net-(J3-Pin_1)")
-		(uuid "012b7f19-5bf0-451b-85e2-de052b6e11f4")
-	)
-	(segment
-		(start 107.596 70.53)
-		(end 106.966 69.9)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(J3-Pin_1)")
-		(uuid "3721ca76-c036-4b7d-a54d-67f925421552")
+		(uuid "1ea1bcfa-bdc4-4d8e-b030-3018e2ec9f4d")
 	)
 	(segment
 		(start 105.901 69.901)
