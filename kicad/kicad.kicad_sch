@@ -4253,7 +4253,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
 			(at 214.63 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5147,7 +5147,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H4.3mm"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH-12mm"
 			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
