@@ -2995,12 +2995,20 @@
 		(uuid "07801360-e576-4c49-ab9d-246fda1f71e8")
 	)
 	(no_connect
+		(at 137.16 71.12)
+		(uuid "088b0edb-f8bc-410a-8f5f-4e56020cfca0")
+	)
+	(no_connect
 		(at 147.32 71.12)
 		(uuid "31d9dda0-1f65-4aa0-92c9-89049652233e")
 	)
 	(no_connect
 		(at 222.25 82.55)
 		(uuid "368378b9-c03f-428f-ad70-cc343559ca2d")
+	)
+	(no_connect
+		(at 139.7 71.12)
+		(uuid "422d951d-4358-4f01-b052-38b0da04afef")
 	)
 	(no_connect
 		(at 222.25 87.63)
@@ -4014,6 +4022,16 @@
 		)
 		(uuid "fd902a88-56df-44bc-afe1-c5059614dec6")
 	)
+	(label "ENC2B"
+		(at 144.78 120.65 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "181297f5-bac0-4c6b-bd68-90bfa3624202")
+	)
 	(label "I2C_SDA"
 		(at 173.99 127 0)
 		(effects
@@ -4034,6 +4052,16 @@
 		)
 		(uuid "3cd273ab-6371-4c1b-8862-c63a7b4e319d")
 	)
+	(label "ENC2A"
+		(at 147.32 121.92 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4360f808-309f-45c5-a08f-eec00f320581")
+	)
 	(label "V_LOGIC"
 		(at 111.76 135.89 90)
 		(effects
@@ -4043,6 +4071,36 @@
 			(justify left bottom)
 		)
 		(uuid "51fd6cdf-79d7-487b-a419-ec06811cefae")
+	)
+	(label "M1A"
+		(at 181.61 71.12 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5979a091-4487-4eab-9782-d86a3c6a93e4")
+	)
+	(label "ENC1B"
+		(at 124.46 63.5 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8b09a89b-7058-449e-a616-ac4efb8f0043")
+	)
+	(label "M2B"
+		(at 181.61 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "93378d19-7bfd-451c-b661-460372932a53")
 	)
 	(label "V_BAT"
 		(at 102.87 62.23 0)
@@ -4063,6 +4121,36 @@
 			(justify left bottom)
 		)
 		(uuid "b6bd28c5-be93-4f8f-828d-461391d4d0c7")
+	)
+	(label "ENC1A"
+		(at 121.92 66.04 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf21bdaf-1914-4254-b16d-70b0da003a6f")
+	)
+	(label "M2A"
+		(at 182.88 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d511c962-3beb-462c-b1a4-aee2058ba2d8")
+	)
+	(label "M1B"
+		(at 177.8 76.2 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f625d1e8-275a-4ce2-832f-d769b49da1a5")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4174,7 +4262,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal"
 			(at 69.85 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4323,7 +4411,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor_Left"
+		(property "Value" "Motor_Right"
 			(at 120.65 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5337,7 +5425,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor_Right"
+		(property "Value" "Motor_Left"
 			(at 148.59 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
